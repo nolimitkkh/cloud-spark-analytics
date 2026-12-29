@@ -1,0 +1,15 @@
+# local data (datasets, model store, SQLite db, test outputs)
+data/
+!data/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# streamlit / local secrets
+.streamlit/secrets.toml
+.env
+
+# logs
+*.log
