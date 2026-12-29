@@ -21,7 +21,7 @@ FIG = ROOT / "docs" / "figures"
 SHOTS = ROOT / "docs" / "screenshots"
 
 APP_URL = "http://165.227.143.95:8501"
-GITHUB_URL = "[GitHub repository link — to be added]"
+GITHUB_URL = "https://github.com/nolimitkkh/cloud-spark-analytics"
 VIDEO_URL = "[Video demonstration link — to be added]"
 
 
@@ -322,8 +322,8 @@ def main():
         "rows and produced 22,215,524 clean rows saved as Parquet in Spaces. Main profile facts: passenger_count, RatecodeID, "
         "store_and_fwd_flag, congestion_surcharge and Airport_fee each have 15.5% missing in the raw data; fare_amount ranges "
         "from −899 to 863,954.79 and trip_distance up to 312,722.6 before filtering, which justifies the range filters.\n\n"
-        "Performance methodology. Two tasks were selected for the scalability evaluation: K-Means (k = 4, maxIter = 12, all "
-        "22.2M prepared rows) and the Random Forest classification (numTrees = 50, maxDepth = 6, max_rows = 300,000). Both were "
+        "Performance methodology. Two tasks were selected for the scalability evaluation: K-Means (k = 4, maxIter = 12, "
+        "rows capped to a 4,000,000-row sample drawn by Spark from the full 22.2M-row prepared dataset) and the Random Forest classification (numTrees = 50, maxDepth = 6, max_rows = 300,000). Both were "
         "run on the same prepared dataset and with identical parameters for cluster sizes of 1, 2, 4 and 8 worker Droplets; the "
         "worker daemons were switched on/off on the same eight Droplets, the Spark master reported exactly n alive workers "
         "before each configuration, and each configuration was executed three times. The measured time is the wall-clock "

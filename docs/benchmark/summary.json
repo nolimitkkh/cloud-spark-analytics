@@ -1,0 +1,401 @@
+{
+  "generated_at": "20261229_054657",
+  "prepared_path": "s3a://spark-cloud-52b7d544/results/f7396d8a75/prepared",
+  "params": {
+    "kmeans": {
+      "k": 4,
+      "max_iter": 12,
+      "max_rows": 4000000
+    },
+    "classification": {
+      "num_trees": 50,
+      "max_depth": 6,
+      "max_rows": 300000
+    }
+  },
+  "reps": 3,
+  "sizes": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "tasks": [
+    "kmeans",
+    "classification"
+  ],
+  "runs": [
+    {
+      "task": "kmeans",
+      "workers": 1,
+      "rep": 1,
+      "seconds": 163.84,
+      "wall_seconds": 163.91,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w1-r1",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 1,
+      "rep": 2,
+      "seconds": 146.94,
+      "wall_seconds": 147.01,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w1-r2",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 1,
+      "rep": 3,
+      "seconds": 153.41,
+      "wall_seconds": 153.48,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w1-r3",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 1,
+      "rep": 1,
+      "seconds": 134.35,
+      "wall_seconds": 134.42,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w1-r1",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 1,
+      "rep": 2,
+      "seconds": 151.5,
+      "wall_seconds": 151.57,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w1-r2",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 1,
+      "rep": 3,
+      "seconds": 144.3,
+      "wall_seconds": 144.38,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w1-r3",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 2,
+      "rep": 1,
+      "seconds": 145.0,
+      "wall_seconds": 145.08,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w2-r1",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 2,
+      "rep": 2,
+      "seconds": 132.59,
+      "wall_seconds": 132.68,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w2-r2",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 2,
+      "rep": 3,
+      "seconds": 143.79,
+      "wall_seconds": 143.86,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w2-r3",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 2,
+      "rep": 1,
+      "seconds": 138.28,
+      "wall_seconds": 138.39,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w2-r1",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 2,
+      "rep": 2,
+      "seconds": 138.3,
+      "wall_seconds": 138.41,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w2-r2",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 2,
+      "rep": 3,
+      "seconds": 139.27,
+      "wall_seconds": 139.34,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w2-r3",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 4,
+      "rep": 1,
+      "seconds": 135.13,
+      "wall_seconds": 135.21,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w4-r1",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 4,
+      "rep": 2,
+      "seconds": 122.06,
+      "wall_seconds": 122.13,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w4-r2",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 4,
+      "rep": 3,
+      "seconds": 114.15,
+      "wall_seconds": 114.22,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w4-r3",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 4,
+      "rep": 1,
+      "seconds": 119.6,
+      "wall_seconds": 119.67,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w4-r1",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 4,
+      "rep": 2,
+      "seconds": 115.73,
+      "wall_seconds": 115.81,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w4-r2",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 4,
+      "rep": 3,
+      "seconds": 127.26,
+      "wall_seconds": 127.34,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w4-r3",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 8,
+      "rep": 1,
+      "seconds": 119.3,
+      "wall_seconds": 119.38,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w8-r1",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 8,
+      "rep": 2,
+      "seconds": 110.26,
+      "wall_seconds": 110.35,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w8-r2",
+      "error_tail": null
+    },
+    {
+      "task": "kmeans",
+      "workers": 8,
+      "rep": 3,
+      "seconds": 126.35,
+      "wall_seconds": 126.43,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/kmeans-w8-r3",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 8,
+      "rep": 1,
+      "seconds": 109.22,
+      "wall_seconds": 109.3,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w8-r1",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 8,
+      "rep": 2,
+      "seconds": 123.04,
+      "wall_seconds": 123.12,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w8-r2",
+      "error_tail": null
+    },
+    {
+      "task": "classification",
+      "workers": 8,
+      "rep": 3,
+      "seconds": 113.99,
+      "wall_seconds": 114.1,
+      "rc": 0,
+      "ok": true,
+      "output": "s3a://spark-cloud-52b7d544/results/bench/20261229_054657/classification-w8-r3",
+      "error_tail": null
+    }
+  ],
+  "kmeans": [
+    {
+      "task": "kmeans",
+      "workers": 1,
+      "runs": 3,
+      "mean_sec": 154.73,
+      "median_sec": 153.41,
+      "min_sec": 146.94,
+      "max_sec": 163.84,
+      "speedup_mean": 1.0,
+      "efficiency_mean": 1.0,
+      "speedup_median": 1.0,
+      "efficiency_median": 1.0
+    },
+    {
+      "task": "kmeans",
+      "workers": 2,
+      "runs": 3,
+      "mean_sec": 140.46,
+      "median_sec": 143.79,
+      "min_sec": 132.59,
+      "max_sec": 145.0,
+      "speedup_mean": 1.102,
+      "efficiency_mean": 0.551,
+      "speedup_median": 1.067,
+      "efficiency_median": 0.533
+    },
+    {
+      "task": "kmeans",
+      "workers": 4,
+      "runs": 3,
+      "mean_sec": 123.78,
+      "median_sec": 122.06,
+      "min_sec": 114.15,
+      "max_sec": 135.13,
+      "speedup_mean": 1.25,
+      "efficiency_mean": 0.313,
+      "speedup_median": 1.257,
+      "efficiency_median": 0.314
+    },
+    {
+      "task": "kmeans",
+      "workers": 8,
+      "runs": 3,
+      "mean_sec": 118.64,
+      "median_sec": 119.3,
+      "min_sec": 110.26,
+      "max_sec": 126.35,
+      "speedup_mean": 1.304,
+      "efficiency_mean": 0.163,
+      "speedup_median": 1.286,
+      "efficiency_median": 0.161
+    }
+  ],
+  "classification": [
+    {
+      "task": "classification",
+      "workers": 1,
+      "runs": 3,
+      "mean_sec": 143.38,
+      "median_sec": 144.3,
+      "min_sec": 134.35,
+      "max_sec": 151.5,
+      "speedup_mean": 1.0,
+      "efficiency_mean": 1.0,
+      "speedup_median": 1.0,
+      "efficiency_median": 1.0
+    },
+    {
+      "task": "classification",
+      "workers": 2,
+      "runs": 3,
+      "mean_sec": 138.62,
+      "median_sec": 138.3,
+      "min_sec": 138.28,
+      "max_sec": 139.27,
+      "speedup_mean": 1.034,
+      "efficiency_mean": 0.517,
+      "speedup_median": 1.043,
+      "efficiency_median": 0.522
+    },
+    {
+      "task": "classification",
+      "workers": 4,
+      "runs": 3,
+      "mean_sec": 120.86,
+      "median_sec": 119.6,
+      "min_sec": 115.73,
+      "max_sec": 127.26,
+      "speedup_mean": 1.186,
+      "efficiency_mean": 0.297,
+      "speedup_median": 1.207,
+      "efficiency_median": 0.302
+    },
+    {
+      "task": "classification",
+      "workers": 8,
+      "runs": 3,
+      "mean_sec": 115.42,
+      "median_sec": 113.99,
+      "min_sec": 109.22,
+      "max_sec": 123.04,
+      "speedup_mean": 1.242,
+      "efficiency_mean": 0.155,
+      "speedup_median": 1.266,
+      "efficiency_median": 0.158
+    }
+  ]
+}
