@@ -185,3 +185,34 @@ UI shows status, results and downloadable artifacts from Spaces.
 NYC TLC Yellow Taxi Trip Records 2025 (Jan–Jun): https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 6 Parquet files, 408,199,712 bytes (389.3 MB), **24,083,384 rows × 20 columns**.
 After preparation: 22,215,524 rows (1,867,860 invalid/duplicate rows removed).
+
+## 7. Performance evaluation (results)
+
+Two Spark tasks were benchmarked on the same prepared dataset (22.2M rows in Spaces) with the same parameters for
+1, 2, 4 and 8 worker Droplets, **3 runs per configuration** (measured wall-clock time of the Spark job, spark-submit to
+completion). K-Means used k=4, maxIter=12 and a 4,000,000-row sample drawn by Spark from the full dataset;
+the classification used numTrees=50, maxDepth=6, max_rows=300,000.
+Full results are in `docs/benchmark/` (`summary.json`, `runs_*.json`, `table_*.csv/.md`).
+
+| Task | Workers | Runs | Mean (s) | Median (s) | Speedup (mean) | Efficiency (mean) |
+|---|---|---|---|---|---|---|
+| K-Means | 1 | 3 | 154.73 | 153.41 | 1.00 | 1.00 |
+| K-Means | 2 | 3 | 140.46 | 143.79 | 1.10 | 0.55 |
+| K-Means | 4 | 3 | 123.78 | 122.06 | 1.25 | 0.31 |
+| K-Means | 8 | 3 | 118.64 | 119.30 | 1.30 | 0.16 |
+| Classification | 1 | 3 | 143.38 | 144.30 | 1.00 | 1.00 |
+| Classification | 2 | 3 | 138.62 | 138.30 | 1.03 | 0.52 |
+| Classification | 4 | 3 | 120.86 | 119.60 | 1.19 | 0.30 |
+| Classification | 8 | 3 | 115.42 | 113.99 | 1.24 | 0.16 |
+
+**Discussion.** Execution time decreases with the number of workers, but speedup is far from linear. The jobs are
+dominated by fixed/partly-serial costs — Spark job start-up, reading the 389 MB Parquet dataset from object storage,
+a distributed sampling pass, shuffle/synchronization between K-Means iterations and writing results back to Spaces
+(Amdahl's law) — while the parallel fraction is small for this dataset. On 8 workers the speedup is 1.30× for K-Means
+and 1.24× for classification (efficiency 0.16 on 8 workers). Larger per-node workloads (e.g., the full 22.2M-row
+K-Means without the 4M sample, which took ~143 s on 8 workers during functional testing) amortise these overheads and
+achieve much better scaling.
+
+Figures: `docs/figures/benchmark_time_speedup.png`, `docs/figures/benchmark_efficiency.png`.
+Report: `docs/SICT4313_Project_Report.docx`. Demo video script: `docs/DEMO_VIDEO_SCRIPT.md`.
+Screenshots: `docs/screenshots/`.
